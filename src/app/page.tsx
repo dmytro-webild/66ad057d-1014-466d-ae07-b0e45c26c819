@@ -47,9 +47,9 @@ export default function LandingPage() {
       logoAlt="Tall Guys Burgers & Fries Logo"
       brandName="Tall Guys Burgers & Fries"
       bottomLeftText="San Angelo, TX"
-      bottomRightText="(123) 456-7890"
+      bottomRightText="(325) 650-5244"
       button={{
-        text: "Order Online",        href: "https://www.ubereats.com/store/tall-guys-burgers-and-fries/t78yN_o2RXe2L9j2G3L5zA"}}
+        text: "Order Online",          href: "https://www.ubereats.com/store/tall-guys-burgers-and-fries/t78yN_o2RXe2L9j2G3L5zA"}}
     />
   </div>
 
@@ -213,7 +213,7 @@ export default function LandingPage() {
         {
           text: "View Map",          href: "https://www.google.com/maps/dir/?api=1&destination=2402+Martin+Luther+King+Dr,+San+Angelo,+TX+76903"},
         {
-          text: "Call Us",          href: "tel:+11234567890"},
+          text: "Call Us",          href: "tel:+13256505244"},
         {
           text: "Order Online",          href: "https://www.ubereats.com/store/tall-guys-burgers-and-fries/t78yN_o2RXe2L9j2G3L5zA"},
       ]}
@@ -254,7 +254,7 @@ export default function LandingPage() {
             {
               label: "Order Delivery",              href: "https://www.ubereats.com/store/tall-guys-burgers-and-fries/t78yN_o2RXe2L9j2G3L5zA"},
             {
-              label: "Call Us",              href: "tel:+11234567890"},
+              label: "Call Us",              href: "tel:+13256505244"},
           ],
         },
       ]}
