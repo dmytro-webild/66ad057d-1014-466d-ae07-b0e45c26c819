@@ -65,8 +65,8 @@ export default function LandingPage() {
         {
           text: "Order Delivery",          href: "https://www.ubereats.com/store/tall-guys-burgers-and-fries/t78yN_o2RXe2L9j2G3L5zA"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/front-view-beef-burgers-with-bacon-cutlery_23-2148784479.jpg"
-      imageAlt="Large juicy smashburger with fries"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EYMd8QfXCHFEjXIlg3brjDGCiq/uploaded-1780357313033-p2ts33jv.jpg"
+      imageAlt="Tall Guys Burger Combo"
       mediaAnimation="slide-up"
     />
   </div>
@@ -173,7 +173,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       names={[
-        "Facebook",        "Yelp",        "Tripadvisor",        "Uber Eats",        "DoorDash",        "San Angelo Standard-Times",        "Texas Foodie Blog"]}
+        "Facebook",        "Yelp",        ""Tripadvisor",        "Uber Eats",        "DoorDash",        "San Angelo Standard-Times",        "Texas Foodie Blog"]}
       title="Featured In & Loved By"
       description="Proudly recognized by local and national food enthusiasts for our exceptional burgers and service."
       speed={40}
