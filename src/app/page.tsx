@@ -37,7 +37,7 @@ export default function LandingPage() {
         {
           name: "Menu",          id: "#menu"},
         {
-          name: "About",          id: "#about"},
+        name: "About",          id: "#about"},
         {
           name: "Reviews",          id: "#reviews"},
         {
@@ -65,8 +65,8 @@ export default function LandingPage() {
         {
           text: "Order Delivery",          href: "https://www.ubereats.com/store/tall-guys-burgers-and-fries/t78yN_o2RXe2L9j2G3L5zA"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/front-view-beef-burgers-with-bacon-cutlery_23-2148784479.jpg"
-      imageAlt="Large juicy smashburger with fries"
+      imageSrc="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      imageAlt="Classic juicy burger"
       mediaAnimation="slide-up"
     />
   </div>
