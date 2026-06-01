@@ -173,7 +173,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       names={[
-        "Facebook",        "Yelp",        ""Tripadvisor",        "Uber Eats",        "DoorDash",        "San Angelo Standard-Times",        "Texas Foodie Blog"]}
+        "Facebook",        "Yelp",        "Tripadvisor",        "Uber Eats",        "DoorDash",        "San Angelo Standard-Times",        "Texas Foodie Blog"]}
       title="Featured In & Loved By"
       description="Proudly recognized by local and national food enthusiasts for our exceptional burgers and service."
       speed={40}
