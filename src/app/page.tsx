@@ -22,7 +22,7 @@ export default function LandingPage() {
         borderRadius="rounded"
         contentWidth="mediumSmall"
         sizing="largeSmallSizeMediumTitles"
-        background="grid"
+        background="radialGradient"
         cardStyle="glass-elevated"
         primaryButtonStyle="double-inset"
         secondaryButtonStyle="solid"
