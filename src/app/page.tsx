@@ -22,7 +22,7 @@ export default function LandingPage() {
         borderRadius="rounded"
         contentWidth="mediumSmall"
         sizing="largeSmallSizeMediumTitles"
-        background="radialGradient"
+        background="circleGradient"
         cardStyle="glass-elevated"
         primaryButtonStyle="double-inset"
         secondaryButtonStyle="solid"
@@ -211,7 +211,7 @@ export default function LandingPage() {
       text="Ready for a taste of the best burgers in San Angelo? Visit us, order online, or give us a call! We're here to serve you the freshest burgers and fries."
       buttons={[
         {
-          text: "View Map",          href: "https://www.google.com/maps/dir/?api=1&destination=2402+Martin+Luther+King+Dr,+San+Angelo,+TX+76903"},
+          text: "View Map",          href: "https://www.google.com/maps/dir/?api=1&destination=2402+Martin+Luther King+Dr,+San+Angelo,+TX+76903"},
         {
           text: "Call Us",          href: "tel:+13256505244"},
         {
